@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# API Keys
+*_key.txt
+secrets/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Wake word models (large files)
+*.onnx
+*.tflite
+data/models/*.onnx
+
+# Data
+data/wake-word-samples/*.wav
+data/recordings/
+
+# Android
+android/build/
+android/.gradle/
+*.apk
